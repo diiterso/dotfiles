@@ -1,0 +1,126 @@
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+    icon-theme: "Papirus-Dark";
+
+    font: "JetBrainsMono Nerd Font 11";
+
+    display-drun: " Apps";
+    display-run: " Run";
+    display-window: " Windows";
+
+    drun-display-format: "{name}";
+    matching: "fuzzy";
+    sort: true;
+
+    terminal: "kitty";
+    click-to-exit: true;
+    disable-history: false;
+}
+
+* {
+    background:     #0f1737;
+    background-alt: #18264a;
+    foreground:     #dddddd;
+    selected:       #3266dd;
+    secondary:      #8ABEB7;
+
+    border-color:   @secondary;
+
+    background-color: @background;
+    text-color:      @foreground;
+}
+
+window {
+    width: 600px;
+    border: 1px;
+    border-color: @border-color;
+    border-radius: 0px;
+    padding: 20px;
+    background-color: @background;
+}
+
+mainbox {
+    spacing: 15px;
+    background-color: transparent;
+}
+
+inputbar {
+    spacing: 10px;
+    padding: 12px;
+    border-radius: 0px;
+    background-color: @background-alt;
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: @secondary;
+    background-color: transparent;
+}
+
+entry {
+    placeholder: "Search applications...";
+    placeholder-color: #707880;
+    background-color: transparent;
+}
+
+element {
+    padding: 9px;
+    spacing: 10px;
+    background-color: #0f1737;
+    text-color: #dddddd;
+}
+
+element normal.normal {
+    background-color: #0f1737;
+    text-color: #dddddd;
+}
+
+element selected.normal {
+    background-color: @secondary;
+    text-color: #0f1737;
+}
+
+element-icon {
+    size: 24px;
+    background-color: transparent;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+}
+
+element alternate.normal {
+    background-color: #0f1737;
+    text-color: #dddddd;
+}
+
+element alternate.active {
+    background-color: #0f1737;
+    text-color: #dddddd;
+}
+
+element alternate.urgent {
+    background-color: #0f1737;
+    text-color: #dddddd;
+}
+
+listview {
+    columns: 1;
+    lines: 6;
+    spacing: 5px;
+    fixed-height: false;
+    scrollbar: false;
+    background-color: transparent;
+}
+
+message {
+    padding: 10px;
+    background-color: transparent;
+}
+
+textbox {
+    background-color: transparent;
+    text-color: @foreground;
+}
