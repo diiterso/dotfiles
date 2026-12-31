@@ -1,7 +1,7 @@
 #!/bin/bash
 
 WIFI="wlp5s0f3u1"
-ETH="enp5s0f4u2"
+ETH="enp5s0f4u1"
 
 wifi_state=$(nmcli -t -f DEVICE,STATE device status |
     awk -F: -v dev="$WIFI" '$1 == dev {print $2}')
