@@ -11,7 +11,11 @@
     },
 
     "display": {
-        "separator": " 󰑃  "
+        "separator": " 󰑃  ",
+        "color": {
+            "keys": "#8ABEB7",
+            "output": "#dddddd"
+        }
     },
 
     "modules": [
